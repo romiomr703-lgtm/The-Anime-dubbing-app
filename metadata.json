@@ -1,0 +1,6 @@
+{
+  "name": "AI Dub Studio",
+  "description": "AI Dub Studio Master Pro — mobile-first AI video dubbing studio with video import, full-featured preview player, series and episode manager, character voice profiles, subtitle studio, and scalable backend integration architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
